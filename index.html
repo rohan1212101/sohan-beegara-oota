@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beegara Oota · Sohan &amp; Deeksha · 13 Dec 2026</title>
+<meta name="description" content="Join us for the Beegara Oota of Sohan &amp; Deeksha — Sunday, 13 December 2026, 11:30 AM onwards, Karnataka State Billiards Association, Bengaluru.">
+<meta name="theme-color" content="#fbf6ea">
+
+<!-- WhatsApp / social link preview. Replace YOUR-SITE-URL with the real address (no trailing slash). -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beegara Oota · Sohan &amp; Deeksha">
+<meta property="og:description" content="Sunday, 13 Dec 2026 · 11:30 AM onwards · Karnataka State Billiards Association, Bengaluru. Tap to RSVP.">
+<meta property="og:url" content="https://rohan1212101.github.io/beegara-oota/">
+<meta property="og:image" content="https://rohan1212101.github.io/beegara-oota/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Serif+Kannada:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:#fbf6ea; --paper:#fffdf7; --gold:#b38a35; --gold-soft:#d9c08a;
+    --brown:#5a3613; --ink:#3b2a1a; --muted:#7b6a55;
+    --marigold:#e8871e; --leaf:#3f7d3a; --leaf-dark:#2f6230; --line:#e6d6b0;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Lora,Georgia,serif;line-height:1.55}
+  img{display:block;max-width:100%}
+  .page{max-width:560px;margin:0 auto;background:var(--paper);min-height:100vh;
+        box-shadow:0 0 0 1px var(--line),0 10px 40px rgba(90,54,19,.08);overflow:hidden}
+
+  /* Hero */
+  .top-art{width:100%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+  .hero{text-align:center;padding:4px 24px 8px;margin-top:-8px}
+  .kn{font-family:"Noto Serif Kannada",serif;font-weight:600;color:var(--brown);font-size:clamp(20px,5.6vw,26px);margin:0}
+  .title{font-family:"Cormorant Garamond",serif;font-weight:600;color:var(--gold);
+         font-size:clamp(36px,10.5vw,54px);letter-spacing:.04em;line-height:1;margin:6px 0 14px}
+  .lede{font-style:italic;color:var(--muted);margin:0 0 10px;font-size:16px}
+  .names{font-family:Lora,serif;font-weight:700;color:var(--brown);font-size:clamp(28px,8.4vw,40px);
+         letter-spacing:.03em;margin:6px 0}
+  .flourish{width:min(260px,70%);height:auto;margin:8px auto;color:var(--gold)}
+
+  /* Countdown */
+  .countdown{display:flex;justify-content:center;gap:10px;margin:18px auto 6px;padding:0 20px}
+  .cd{min-width:66px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center}
+  .cd b{display:block;font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1;color:var(--brown)}
+  .cd span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .cd-note{text-align:center;color:var(--muted);font-size:14px;margin:4px 20px 0}
+
+  .feast{width:100%;margin:18px 0 4px}
+
+  /* Sections */
+  section{padding:10px 24px 8px}
+  h2{font-family:"Cormorant Garamond",serif;font-weight:700;color:var(--gold);font-size:28px;
+     text-align:center;margin:18px 0 14px;letter-spacing:.03em}
+  .details{display:grid;gap:12px}
+  .card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+  .card .ic{flex:0 0 38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--marigold)}
+  .card h3{margin:0 0 2px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .card p{margin:0;color:var(--brown);font-weight:500}
+  .card small{display:block;color:var(--muted);font-size:14px;font-weight:400}
+
+  .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:16px 0 4px}
+  .btn{appearance:none;border:1px solid var(--gold);background:#fff;color:var(--brown);font:500 15px Lora,serif;
+       padding:11px 16px;border-radius:999px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+  .btn:active{transform:translateY(1px)}
+  .btn.primary{background:var(--leaf);border-color:var(--leaf);color:#fff}
+  .btn.primary:hover{background:var(--leaf-dark)}
+  .btn svg{width:18px;height:18px}
+
+  /* RSVP */
+  form{display:grid;gap:14px;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:20px 18px}
+  label.f{display:grid;gap:6px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  input[type=text],input[type=tel],textarea{font:16px Lora,serif;color:var(--ink);background:#fff;border:1px solid var(--line);
+       border-radius:10px;padding:12px 12px;width:100%;outline:none}
+  input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(179,138,53,.15)}
+  textarea{resize:vertical;min-height:70px}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .seg input{position:absolute;opacity:0;pointer-events:none}
+  .seg label{border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px 8px;text-align:center;cursor:pointer;
+             font-size:15px;color:var(--brown);text-transform:none;letter-spacing:0}
+  .seg input:checked + label{border-color:var(--leaf);background:#eef5ea;color:var(--leaf-dark);font-weight:600}
+  .seg input:focus-visible + label{outline:2px solid var(--gold);outline-offset:2px}
+  .stepper{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:10px;background:#fff;width:max-content}
+  .stepper button{width:48px;height:46px;border:0;background:none;font-size:22px;color:var(--brown);cursor:pointer}
+  .stepper output{min-width:48px;text-align:center;font-size:18px;font-weight:600;color:var(--brown)}
+  .hint{font-size:13px;color:var(--muted);text-transform:none;letter-spacing:0}
+  .err{color:#a1361c;font-size:14px;min-height:1em;margin:0}
+  .hidden{display:none!important}
+  .thanks{text-align:center;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:24px 18px}
+  .thanks .big{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--leaf-dark);margin:0 0 6px;font-weight:700}
+  .linkish{background:none;border:0;color:var(--gold);text-decoration:underline;font:inherit;cursor:pointer;padding:0}
+
+  footer{text-align:center;padding:26px 24px 40px;color:var(--muted)}
+  footer .sign{font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--brown);margin:6px 0 10px;font-weight:600}
+  footer a{color:var(--gold)}
+
+  /* Host dashboard */
+  .admin{position:fixed;inset:0;background:rgba(59,42,26,.55);display:flex;align-items:flex-end;justify-content:center;z-index:10}
+  .admin .sheet{background:var(--paper);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px 20px 30px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0 16px}
+  .stat{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .stat b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;line-height:1;color:var(--brown)}
+  .stat span{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  .stat.hl{background:#eef5ea;border-color:#cfe2c7}
+  .stat.hl b{color:var(--leaf-dark)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  td.n{text-align:center}
+  .no{color:#a1361c}
+  .msg{display:block;color:var(--muted);font-style:italic;font-size:13px}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <img class="top-art" src="top.jpg" alt="" width="1200" height="339">
+
+  <header class="hero">
+    <p class="kn" lang="kn">ಬೀಗರ ಊಟದ ಆಮಂತ್ರಣ</p>
+    <h1 class="title">BEEGARA OOTA</h1>
+    <p class="lede">You are warmly invited to the wedding feast of</p>
+    <svg class="flourish" viewBox="0 0 260 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M10 12h80M170 12h80"/><path d="M95 12c8-10 20-10 24 0-4 10-16 10-24 0zM165 12c-8-10-20-10-24 0 4 10 16 10 24 0z"/></g><g fill="currentColor"><circle cx="130" cy="12" r="4"/><circle cx="6" cy="12" r="2"/><circle cx="254" cy="12" r="2"/></g></svg>
+    <p class="names">SOHAN &amp; DEEKSHA</p>
+    <svg class="flourish" viewBox="0 0 260 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M10 12h80M170 12h80"/><path d="M95 12c8-10 20-10 24 0-4 10-16 10-24 0zM165 12c-8-10-20-10-24 0 4 10 16 10 24 0z"/></g><g fill="currentColor"><circle cx="130" cy="12" r="4"/><circle cx="6" cy="12" r="2"/><circle cx="254" cy="12" r="2"/></g></svg>
+  </header>
+
+  <div class="countdown" id="countdown" aria-live="polite">
+    <div class="cd"><b id="cd-d">–</b><span>Days</span></div>
+    <div class="cd"><b id="cd-h">–</b><span>Hours</span></div>
+    <div class="cd"><b id="cd-m">–</b><span>Mins</span></div>
+  </div>
+  <p class="cd-note" id="cd-note">until we eat together</p>
+
+  <img class="feast" src="feast.jpg" alt="A traditional feast served on a banana leaf" width="1100" height="319">
+
+  <section aria-labelledby="when">
+    <h2 id="when">When &amp; Where</h2>
+    <div class="details">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <div><h3>Date</h3><p>Sunday, 13 December 2026</p></div>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><h3>Time</h3><p>11:30 AM onwards</p><small>Lunch</small></div>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div><h3>Venue</h3><p>The Karnataka State Billiards Association</p><small>No. 5/1, Jasma Bhavan Road, Bengaluru – 560 052</small></div>
+      </div>
+    </div>
+    <div class="btns">
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Karnataka+State+Billiards+Association%2C+Jasma+Bhavan+Road%2C+Bengaluru+560052">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Open in Maps</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Beegara%20Oota%20%E2%80%93%20Sohan%20%26%20Deeksha&amp;dates=20261213T060000Z/20261213T100000Z&amp;location=The%20Karnataka%20State%20Billiards%20Association%2C%20No.%205%2F1%2C%20Jasma%20Bhavan%20Road%2C%20Bengaluru%20560052&amp;details=Beegara%20Oota%20of%20Sohan%20%26%20Deeksha.%2011%3A30%20AM%20onwards.">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Google Calendar</a>
+      <a class="btn" href="invite.ics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>Apple / Outlook</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="rsvp">
+    <h2 id="rsvp">Will you join us?</h2>
+
+    <form id="rsvp-form" novalidate>
+      <label class="f">Your name
+        <input type="text" name="name" autocomplete="name" maxlength="80" required placeholder="e.g. Ramesh Kumar">
+      </label>
+      <label class="f">Phone number
+        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" required placeholder="WhatsApp number">
+        <span class="hint">Only used so your RSVP isn't counted twice.</span>
+      </label>
+      <div class="f" style="display:grid;gap:6px">
+        <span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">Attending?</span>
+        <div class="seg" role="radiogroup">
+          <input type="radio" id="att-yes" name="attending" value="yes" checked><label for="att-yes">Yes, I'll be there</label>
+          <input type="radio" id="att-no" name="attending" value="no"><label for="att-no">Sorry, can't make it</label>
+        </div>
+      </div>
+      <div class="f" id="guests-wrap" style="display:grid;gap:6px">
+        <span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">Number of people (including you)</span>
+        <div class="stepper">
+          <button type="button" id="g-minus" aria-label="Fewer people">−</button>
+          <output id="g-val" aria-live="polite">1</output>
+          <button type="button" id="g-plus" aria-label="More people">+</button>
+        </div>
+      </div>
+      <label class="f">Message for the couple <span class="hint">(optional)</span>
+        <textarea name="message" maxlength="300" placeholder="Your wishes…"></textarea>
+      </label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn primary" type="submit" id="submit" style="justify-content:center;width:100%">Send RSVP</button>
+    </form>
+
+    <div class="thanks hidden" id="thanks">
+      <p class="big" id="thanks-title">Thank you!</p>
+      <p id="thanks-body" style="margin:0 0 14px"></p>
+      <button class="linkish" id="edit">Change my response</button>
+    </div>
+  </section>
+
+  <footer>
+    <p class="sign">Can't wait to celebrate with you</p>
+    <p style="margin:0 0 6px">— Families of Sohan &amp; Deeksha</p>
+    <p style="margin:14px 0 0;font-size:14px"><a href="invite.jpg" download>Save the invitation card</a></p>
+  </footer>
+</main>
+
+<!-- Host view: open the page with ?admin=YOUR_ADMIN_KEY -->
+<div class="admin hidden" id="admin" role="dialog" aria-modal="true" aria-labelledby="admin-h">
+  <div class="sheet">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2 id="admin-h" style="margin:0;text-align:left">RSVP count</h2>
+      <div style="display:flex;gap:8px">
+        <button class="btn" id="admin-refresh" style="padding:8px 12px">Refresh</button>
+        <button class="btn" id="admin-close" style="padding:8px 12px">Close</button>
+      </div>
+    </div>
+    <p class="err" id="admin-err"></p>
+    <div class="stats" id="stats"></div>
+    <table><thead><tr><th>Name</th><th class="n">People</th><th>When</th></tr></thead><tbody id="rows"></tbody></table>
+  </div>
+</div>
+
+<script>
+/* ============ CONFIG ============ */
+// Paste your Google Apps Script web-app URL here (ends in /exec).
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbywi6BdzKp3x5uRtQOD6xf9-a4IHCd2T_chh2JrZFe2XDDwdjaBCRIc3h2YLgHYpDBG/exec";
+const EVENT_START = new Date("2026-12-13T11:30:00+05:30");
+const EVENT_END   = new Date("2026-12-13T16:00:00+05:30");
+const MAX_GUESTS  = 10;
+/* ================================ */
+
+const configured = /^https:\/\/script\.google\.com\//.test(SCRIPT_URL);
+const store = {
+  get(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ---- Countdown ---- */
+function tick(){
+  const now = new Date(), d = EVENT_START - now;
+  const note = document.getElementById("cd-note"), box = document.getElementById("countdown");
+  if (d <= 0){
+    box.classList.add("hidden");
+    note.textContent = now < EVENT_END ? "The feast is on — see you there!" : "Thank you for celebrating with us!";
+    return;
+  }
+  const m = Math.floor(d/60000);
+  document.getElementById("cd-d").textContent = Math.floor(m/1440);
+  document.getElementById("cd-h").textContent = Math.floor(m%1440/60);
+  document.getElementById("cd-m").textContent = m%60;
+}
+tick(); setInterval(tick, 30000);
+
+/* ---- Visit counter (one ping per page load; unique visitors via a random id) ---- */
+const params = new URLSearchParams(location.search);
+const adminKey = params.get("admin");
+let visitorId = store.get("oota_vid");
+if (!visitorId){ visitorId = Math.random().toString(36).slice(2) + Date.now().toString(36); store.set("oota_vid", visitorId); }
+if (configured && !adminKey){
+  fetch(SCRIPT_URL, { method:"POST", mode:"no-cors", keepalive:true,
+    body: JSON.stringify({ type:"view", visitorId, ref: document.referrer || "" }) }).catch(()=>{});
+}
+
+/* ---- RSVP form ---- */
+const form = document.getElementById("rsvp-form");
+const F = form.elements;
+const err = document.getElementById("err");
+const gVal = document.getElementById("g-val");
+let guests = 1;
+function setGuests(n){ guests = Math.max(1, Math.min(MAX_GUESTS, n)); gVal.textContent = guests; }
+document.getElementById("g-minus").onclick = () => setGuests(guests-1);
+document.getElementById("g-plus").onclick  = () => setGuests(guests+1);
+form.addEventListener("change", e => {
+  if (e.target.name === "attending")
+    document.getElementById("guests-wrap").classList.toggle("hidden", e.target.value === "no");
+});
+
+function showThanks(r){
+  document.getElementById("thanks-title").textContent = r.attending === "yes" ? "Thank you, " + r.name.split(" ")[0] + "!" : "Thank you for letting us know";
+  document.getElementById("thanks-body").textContent = r.attending === "yes"
+    ? "We've saved a place for " + r.guests + (r.guests === 1 ? " person" : " people") + ". See you on Sunday, 13 December!"
+    : "We'll miss you, " + r.name.split(" ")[0] + ". Thank you for your wishes.";
+  form.classList.add("hidden");
+  document.getElementById("thanks").classList.remove("hidden");
+}
+const saved = store.get("oota_rsvp");
+if (saved && !adminKey) showThanks(saved);
+
+document.getElementById("edit").onclick = () => {
+  const r = store.get("oota_rsvp") || {};
+  F.name.value = r.name || ""; F.phone.value = r.phone || ""; F.message.value = r.message || "";
+  form.querySelector(`input[name=attending][value=${r.attending === "no" ? "no" : "yes"}]`).checked = true;
+  document.getElementById("guests-wrap").classList.toggle("hidden", r.attending === "no");
+  setGuests(r.guests || 1);
+  document.getElementById("thanks").classList.add("hidden");
+  form.classList.remove("hidden");
+  F.name.focus();
+};
+
+form.addEventListener("submit", async e => {
+  e.preventDefault(); err.textContent = "";
+  const name = F.name.value.trim().replace(/\s+/g," ");
+  const phone = F.phone.value.trim();
+  const digits = phone.replace(/\D/g,"");
+  const attending = F.attending.value;
+  if (name.length < 2){ err.textContent = "Please enter your name."; F.name.focus(); return; }
+  if (digits.length < 8){ err.textContent = "Please enter a valid phone number."; F.phone.focus(); return; }
+  const r = { type:"rsvp", name, phone, attending, guests: attending === "yes" ? guests : 0,
+              message: F.message.value.trim().slice(0,300), visitorId };
+  if (!configured){ err.textContent = "RSVP isn't connected yet (SCRIPT_URL not set)."; return; }
+
+  const btn = document.getElementById("submit");
+  btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    let ok = false;
+    try {
+      const res = await fetch(SCRIPT_URL, { method:"POST", body: JSON.stringify(r) });
+      const j = await res.json(); ok = !!j.ok;
+      if (!ok && j.error) throw new Error(j.error);
+    } catch (readErr) {
+      // Some in-app browsers block reading the reply; send blind as a fallback.
+      await fetch(SCRIPT_URL, { method:"POST", mode:"no-cors", body: JSON.stringify(r) });
+      ok = true;
+    }
+    if (ok){ store.set("oota_rsvp", r); showThanks(r); }
+  } catch (e2) {
+    err.textContent = "Couldn't send — please check your connection and try again.";
+  } finally {
+    btn.disabled = false; btn.textContent = "Send RSVP";
+  }
+});
+
+/* ---- Host dashboard ---- */
+const adminEl = document.getElementById("admin");
+function fmtTime(iso){
+  const d = new Date(iso); if (isNaN(d)) return "";
+  return d.toLocaleString("en-IN", { day:"numeric", month:"short", hour:"numeric", minute:"2-digit" });
+}
+function stat(label, value, hl){
+  const div = document.createElement("div"); div.className = "stat" + (hl ? " hl" : "");
+  const b = document.createElement("b"); b.textContent = value;
+  const s = document.createElement("span"); s.textContent = label;
+  div.append(b, s); return div;
+}
+async function loadAdmin(){
+  const aerr = document.getElementById("admin-err"); aerr.textContent = "Loading…";
+  try {
+    const res = await fetch(SCRIPT_URL + "?action=stats&key=" + encodeURIComponent(adminKey));
+    const j = await res.json();
+    if (!j.ok) throw new Error(j.error || "Failed");
+    aerr.textContent = "";
+    const st = document.getElementById("stats"); st.replaceChildren(
+      stat("People coming", j.totalGuests, true),
+      stat("RSVPs (yes)", j.yesCount),
+      stat("Can't make it", j.noCount),
+      stat("Devices opened link", j.uniqueVisitors)
+    );
+    const tb = document.getElementById("rows"); tb.replaceChildren();
+    j.rsvps.forEach(r => {
+      const tr = document.createElement("tr");
+      const td1 = document.createElement("td");
+      const nm = document.createElement("span"); nm.textContent = r.name;
+      if (r.attending !== "yes") nm.className = "no";
+      td1.append(nm);
+      if (r.phone){ const p = document.createElement("span"); p.className="msg"; p.style.fontStyle="normal"; p.textContent = r.phone; td1.append(p); }
+      if (r.message){ const m = document.createElement("span"); m.className="msg"; m.textContent = "“" + r.message + "”"; td1.append(m); }
+      const td2 = document.createElement("td"); td2.className = "n"; td2.textContent = r.attending === "yes" ? r.guests : "—";
+      const td3 = document.createElement("td"); td3.textContent = fmtTime(r.time);
+      tr.append(td1, td2, td3); tb.append(tr);
+    });
+  } catch (e) {
+    aerr.textContent = "Couldn't load: " + (e.message || e) + ". Check the admin key and script URL.";
+  }
+}
+if (adminKey){
+  adminEl.classList.remove("hidden");
+  document.getElementById("admin-close").onclick = () => adminEl.classList.add("hidden");
+  document.getElementById("admin-refresh").onclick = loadAdmin;
+  if (configured) loadAdmin(); else document.getElementById("admin-err").textContent = "SCRIPT_URL not set yet.";
+}
+</script>
+</body>
+</html>
